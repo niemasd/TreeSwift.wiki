@@ -19,7 +19,6 @@ tree = read_tree_newick(tree_string)
 ```
 
 ## Performing a Tree Traversal
-Currently, TreeSwift supports the following tree traversals:
 * [Pre-Order](https://en.wikipedia.org/wiki/Tree_traversal#Pre-order_(NLR))
     ```python
     for node in tree.traverse_preorder():
@@ -47,7 +46,6 @@ Currently, TreeSwift supports the following tree traversals:
     ```
 
 ## Tree Properties
-Currently, TreeSwift can compute the following tree properties:
 * Average Branch Length
     ```python
     all_branches  = t.avg_branch_length()               # include all branches
@@ -60,7 +58,6 @@ Currently, TreeSwift can compute the following tree properties:
     ```
 
 ## Iterating Over Lengths
-Currently, TreeSwift allows iterating over the following lengths:
 * Branch Lengths
     ```python
     for branch_length in tree.branch_lengths():               # include all branches
@@ -84,3 +81,8 @@ Currently, TreeSwift allows iterating over the following lengths:
     for delta in tree.coalescence_waiting_times(backward=False): # forward in time (root to leaves)
         print(delta)
     ```
+
+## Tree Modifications
+* Collapse Short Branches
+    ```python
+    t.collapse_short_branches(0.05) # collapse all branches ≤ 0.05 in length
