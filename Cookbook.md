@@ -125,8 +125,8 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
 * Number of Nodes
     ```python
     all_nodes = tree.num_nodes()                 # include all nodes
-    only_internal = tree.num_nodes(leaves=False) # exclude terminal branches
-    only_leaves = tree.num_nodes(internal=False) # exclude internal branches
+    only_internal = tree.num_nodes(leaves=False) # exclude terminal nodes
+    only_leaves = tree.num_nodes(internal=False) # exclude internal nodes
     ```
 
 ## Iterating Over Lengths
