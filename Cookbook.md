@@ -16,6 +16,7 @@ from treeswift import read_tree_newick
 import gzip
 tree_string = gzip.open('example.tre.gz').read().decode()
 t = read_tree_newick(tree_string)
+```
 
 ## Performing a tree traversal
 Currently, TreeSwift supports the following tree traversals:
