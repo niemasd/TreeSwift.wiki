@@ -135,6 +135,10 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
     sackin_by_pda = tree.sackin(normalize='pda')   # normalize to the PDA model
     sackin_raw = tree.sackin(normalize=None)       # don't normalize
     ```
+* Treeness (sum of internal branch lengths / sum of all branch lengths)
+    ```python
+    t = tree.treeness()
+    ```
 
 ## Iterating Over Lengths
 * Branch Lengths
@@ -178,14 +182,22 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
 * Extracting Subtree With Labels
     ```python
     labels_to_keep = {'A','B','C'}
-    t2 = tree.extract_tree_with(labels_to_keep)
+    tree2 = tree.extract_tree_with(labels_to_keep)
     ```
 * Extracting Subtree Without Labels
     ```python
     labels_to_remove = {'A','B','C'}
-    t3 = tree.extract_tree_with(labels_to_remove)
+    tree3 = tree.extract_tree_with(labels_to_remove)
     ```
 * Resolve Polytomies Arbitrarily with 0-length Branches
     ```python
-    t4 = tree.resolve_polytomies()
+    tree4 = tree.resolve_polytomies()
+    ```
+* Scale Edges by Multiplier
+    ```python
+    tree5 = tree.scale_edges(100)
+    ```
+* Suppress Unifurcations
+    ```python
+    tree6 = tree. suppress_unifurcations()
     ```
