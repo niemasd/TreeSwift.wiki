@@ -70,6 +70,10 @@ tree = read_tree_newick(tree_string)
     only_internal = tree.edge_length_sum(terminal=False) # exclude terminal branches
     only_terminal = tree.edge_length_sum(internal=False) # exclude internal branches
     ```
+* Furthest Node from Root
+    ```python
+    node,distance = t.furthest_from_root() # returns a (node,distance) tuple
+    ```
 
 ## Iterating Over Lengths
 * Branch Lengths
