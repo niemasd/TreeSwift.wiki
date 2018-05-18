@@ -110,3 +110,13 @@ tree = read_tree_newick(tree_string)
     ```python
     t.collapse_short_branches(0.05) # collapse all branches <= 0.05 in length
     ```
+* Extracting Subtree With Labels
+    ```python
+    labels_to_keep = {'A','B','C'}
+    t2 = t.extract_tree_with(labels_to_keep)
+    ```
+* Extracting Subtree Without Labels
+    ```python
+    labels_to_remove = {'A','B','C'}
+    t3 = t.extract_tree_with(labels_to_remove)
+    ```
