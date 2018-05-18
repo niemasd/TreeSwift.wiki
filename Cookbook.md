@@ -16,3 +16,9 @@ from treeswift import read_tree_newick
 import gzip
 tree_string = gzip.open('example.tre.gz').read().decode()
 t = read_tree_newick(tree_string)
+
+## Performing a tree traversal
+Currently, TreeSwift supports the following tree traversals:
+* [Pre-Order](https://en.wikipedia.org/wiki/Tree_traversal#Pre-order_(NLR))
+* [Post-Order](https://en.wikipedia.org/wiki/Tree_traversal#Post-order_(LRN))
+* [In-Order](https://en.wikipedia.org/wiki/Tree_traversal#In-order_(LNR)) (only for fully-bifurcating trees, i.e., all nodes have 0 or 2 children)
