@@ -26,6 +26,22 @@ Currently, TreeSwift supports the following tree traversals:
         print(node)
     ```
 * [Post-Order](https://en.wikipedia.org/wiki/Tree_traversal#Post-order_(LRN))
+    ```python
+    for node in tree.traverse_postorder():
+        print(node)
+    ```
 * [In-Order](https://en.wikipedia.org/wiki/Tree_traversal#In-order_(LNR)) (only for fully-bifurcating trees, i.e., all nodes have 0 or 2 children)
+    ```python
+    for node in tree.traverse_inorder():
+        print(node)
+    ```
 * [Level-Order](https://en.wikipedia.org/wiki/Tree_traversal#Breadth-first_search)
+    ```python
+    for node in tree.traverse_levelorder():
+        print(node)
+    ```
 * Root-Distance-Order (in ascending or descending order of distance from the root)
+    ```python
+    for node in tree.traverse_rootdistorder():
+        print(node)
+    ```
