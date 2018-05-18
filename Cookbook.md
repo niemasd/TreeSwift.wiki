@@ -56,6 +56,10 @@ tree = read_tree_newick(tree_string)
     ```python
     leaf,distance = t.closest_leaf_to_root() # returns a (leaf,distance) tuple
     ```
+* Diameter (i.e., maximum leaf-to-leaf distance)
+    ```python
+    d = tree.diameter()
+    ```
 
 ## Iterating Over Lengths
 * Branch Lengths
@@ -85,4 +89,5 @@ tree = read_tree_newick(tree_string)
 ## Tree Modifications
 * Collapse Short Branches
     ```python
-    t.collapse_short_branches(0.05) # collapse all branches ≤ 0.05 in length
+    t.collapse_short_branches(0.05) # collapse all branches <= 0.05 in length
+    ```
