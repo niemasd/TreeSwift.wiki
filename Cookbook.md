@@ -60,6 +60,10 @@ tree = read_tree_newick(tree_string)
     ```python
     d = tree.diameter()
     ```
+* Distance Matrix (patristic distances between leaves)
+    ```python
+    M = tree.distance_matrix()
+    ```
 
 ## Iterating Over Lengths
 * Branch Lengths
