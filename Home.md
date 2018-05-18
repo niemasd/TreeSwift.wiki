@@ -27,4 +27,4 @@ for node in tree.traverse_postorder():
     print(node)
 ```
 
-For more examples, take a look at the [Cookbook](./Cookbook)
+For more examples, take a look at the [Cookbook](./Cookbook).
