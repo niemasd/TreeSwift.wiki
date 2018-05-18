@@ -96,6 +96,11 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
     ```python
     h = tree.height()
     ```
+* Most Recent Common Ancestor
+    ```python
+    leaves_of_interest = {'A','B','C'}
+    m = tree.mrca(leaves_of_interest) # returns MRCA of A, B, and C
+    ```
 
 ## Iterating Over Lengths
 * Branch Lengths
