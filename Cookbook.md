@@ -89,6 +89,15 @@ tree = read_tree_newick(tree_string)
     for delta in tree.coalescence_waiting_times(backward=False): # forward in time (root to leaves)
         print(delta)
     ```
+* Distances from Root
+    ```python
+    for d in tree.distances_from_root():               # include all nodes
+        print(d)
+    for d in tree.distances_from_root(leaves=False):   # exclude leaves
+        print(d)
+    for d in tree.distances_from_root(internal=False): # exclude internal nodes
+        print(d)
+    ```
 
 ## Tree Modifications
 * Collapse Short Branches
