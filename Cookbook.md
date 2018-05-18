@@ -23,3 +23,5 @@ Currently, TreeSwift supports the following tree traversals:
 * [Pre-Order](https://en.wikipedia.org/wiki/Tree_traversal#Pre-order_(NLR))
 * [Post-Order](https://en.wikipedia.org/wiki/Tree_traversal#Post-order_(LRN))
 * [In-Order](https://en.wikipedia.org/wiki/Tree_traversal#In-order_(LNR)) (only for fully-bifurcating trees, i.e., all nodes have 0 or 2 children)
+* [Level-Order](https://en.wikipedia.org/wiki/Tree_traversal#Breadth-first_search)
+* Root-Distance-Order (in ascending or descending order of distance from the root)
