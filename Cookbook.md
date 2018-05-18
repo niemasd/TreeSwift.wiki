@@ -54,6 +54,10 @@ Currently, TreeSwift can compute the following tree properties:
     only_internal = t.avg_branch_length(terminal=False) # exclude terminal branches
     only_terminal = t.avg_branch_length(internal=False) # exclude internal branches
     ```
+* Closest Leaf to Root
+    ```python
+    leaf,distance = t.closest_leaf_to_root() # returns a (leaf,distance) tuple
+    ```
 
 ## Iterating Over Lengths
 Currently, TreeSwift allows iterating over the following lengths:
