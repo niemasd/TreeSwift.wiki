@@ -120,13 +120,20 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
     ```
 * Number of Lineages at Given Distance from Root
     ```python
-    num = tree. num_lineages_at(0.5)
+    num = tree.num_lineages_at(0.5)
     ```
 * Number of Nodes
     ```python
     all_nodes = tree.num_nodes()                 # include all nodes
     only_internal = tree.num_nodes(leaves=False) # exclude terminal nodes
     only_leaves = tree.num_nodes(internal=False) # exclude internal nodes
+    ```
+* Sackin Index
+    ```python
+    sackin_by_leaves = tree.sackin()               # default normalizes by number of leaves
+    sackin_by_yule = tree.sackin(normalize='yule') # normalize to Yule model
+    sackin_by_pda = tree.sackin(normalize='pda')   # normalize to the PDA model
+    sackin_raw = tree.sackin(normalize=None)       # don't normalize
     ```
 
 ## Iterating Over Lengths
@@ -177,4 +184,8 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
     ```python
     labels_to_remove = {'A','B','C'}
     t3 = tree.extract_tree_with(labels_to_remove)
+    ```
+* Resolve Polytomies Arbitrarily with 0-length Branches
+    ```python
+    t4 = tree.resolve_polytomies()
     ```
