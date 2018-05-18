@@ -18,6 +18,20 @@ tree_string = gzip.open('example.tre.gz').read().decode()
 tree = read_tree_newick(tree_string)
 ```
 
+For easy searching and manipulation given a label, TreeSwift can create a dictionary mapping labels (strings) to `Node` objects in the `Tree`. By default, the function `label_to_node` only selects leaves:
+
+```python
+map_leaves = tree.label_to_node()
+```
+
+Alternatively, you can select all nodes, only internal nodes, or the nodes specified by a given set of strings (labels):
+
+```python
+map_all = tree.label_to_node(selection='all')
+map_internal = tree.label_to_node(selection='internal')
+map_specific = tree.label_to_node(selection={'A','B','C'})
+```
+
 ## Performing a Tree Traversal
 * [Pre-Order](https://en.wikipedia.org/wiki/Tree_traversal#Pre-order_(NLR))
     ```python
@@ -48,13 +62,13 @@ tree = read_tree_newick(tree_string)
 ## Tree Properties
 * Average Branch Length
     ```python
-    all_branches  = t.avg_branch_length()               # include all branches
-    only_internal = t.avg_branch_length(terminal=False) # exclude terminal branches
-    only_terminal = t.avg_branch_length(internal=False) # exclude internal branches
+    all_branches  = tree.avg_branch_length()               # include all branches
+    only_internal = tree.avg_branch_length(terminal=False) # exclude terminal branches
+    only_terminal = tree.avg_branch_length(internal=False) # exclude internal branches
     ```
 * Closest Leaf to Root
     ```python
-    leaf,distance = t.closest_leaf_to_root() # returns a (leaf,distance) tuple
+    leaf,distance = tree.closest_leaf_to_root() # returns a (leaf,distance) tuple
     ```
 * Diameter (i.e., maximum leaf-to-leaf distance)
     ```python
@@ -72,7 +86,15 @@ tree = read_tree_newick(tree_string)
     ```
 * Furthest Node from Root
     ```python
-    node,distance = t.furthest_from_root() # returns a (node,distance) tuple
+    node,distance = tree.furthest_from_root() # returns a (node,distance) tuple
+    ```
+* Gamma Statistic (Pybus and Harvey, 2000)
+    ```python
+    gamma = tree.gamma_statistic()
+    ```
+* Height (i.e., maximum distance from root)
+    ```python
+    h = tree.height()
     ```
 
 ## Iterating Over Lengths
@@ -112,15 +134,15 @@ tree = read_tree_newick(tree_string)
 ## Tree Modifications
 * Collapse Short Branches
     ```python
-    t.collapse_short_branches(0.05) # collapse all branches <= 0.05 in length
+    tree.collapse_short_branches(0.05) # collapse all branches <= 0.05 in length
     ```
 * Extracting Subtree With Labels
     ```python
     labels_to_keep = {'A','B','C'}
-    t2 = t.extract_tree_with(labels_to_keep)
+    t2 = tree.extract_tree_with(labels_to_keep)
     ```
 * Extracting Subtree Without Labels
     ```python
     labels_to_remove = {'A','B','C'}
-    t3 = t.extract_tree_with(labels_to_remove)
+    t3 = tree.extract_tree_with(labels_to_remove)
     ```
