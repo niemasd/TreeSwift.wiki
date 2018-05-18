@@ -70,3 +70,10 @@ Currently, TreeSwift allows iterating over the following lengths:
     for branch_length in tree.branch_lengths(internal=False): # exclude internal branches
         print(branch_length)
     ```
+* Coalescence Times
+    ```python
+    for time in tree.coalescence_times():               # backward in time
+        print(time)
+    for time in tree.coalescence_times(backward=False): # forward in time
+        print(time)
+    ```
