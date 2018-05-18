@@ -72,8 +72,8 @@ Currently, TreeSwift allows iterating over the following lengths:
     ```
 * Coalescence Times
     ```python
-    for time in tree.coalescence_times():               # backward in time
+    for time in tree.coalescence_times():               # backward in time (leaves to root)
         print(time)
-    for time in tree.coalescence_times(backward=False): # forward in time
+    for time in tree.coalescence_times(backward=False): # forward in time (root to leaves)
         print(time)
     ```
