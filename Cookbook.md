@@ -50,7 +50,7 @@ Currently, TreeSwift supports the following tree traversals:
 Currently, TreeSwift can compute the following tree properties:
 * Average Branch Length
     ```python
-    all_branches  = t.avg_branch_length()                # include all branches
+    all_branches  = t.avg_branch_length()               # include all branches
     only_internal = t.avg_branch_length(terminal=False) # exclude terminal branches
     only_terminal = t.avg_branch_length(internal=False) # exclude internal branches
     ```
