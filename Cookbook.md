@@ -64,6 +64,12 @@ tree = read_tree_newick(tree_string)
     ```python
     M = tree.distance_matrix()
     ```
+* Edge Length Sum (i.e., Tree Length)
+    ```python
+    all_edges = tree.edge_length_sum()                   # include all branches
+    only_internal = tree.edge_length_sum(terminal=False) # exclude terminal branches
+    only_terminal = tree.edge_length_sum(internal=False) # exclude internal branches
+    ```
 
 ## Iterating Over Lengths
 * Branch Lengths
