@@ -54,3 +54,15 @@ Currently, TreeSwift can compute the following tree properties:
     only_internal = t.avg_branch_length(terminal=False) # exclude terminal branches
     only_terminal = t.avg_branch_length(internal=False) # exclude internal branches
     ```
+
+## Iterating Over Lengths
+Currently, TreeSwift allows iterating over the following lengths:
+* Branch Lengths
+    ```python
+    for branch_length in tree.branch_lengths():               # include all branches
+        print(branch_length)
+    for branch_length in tree.branch_lengths(terminal=False): # exclude terminal branches
+        print(branch_length)
+    for branch_length in tree.branch_lengths(internal=False): # exclude internal branches
+        print(branch_length)
+    ```
