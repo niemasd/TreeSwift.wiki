@@ -118,6 +118,16 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
     leaves_of_interest = {'A','B','C'}
     m = tree.mrca(leaves_of_interest) # returns MRCA of A, B, and C
     ```
+* Number of Lineages at Given Distance from Root
+    ```python
+    num = tree. num_lineages_at(0.5)
+    ```
+* Number of Nodes
+    ```python
+    all_nodes = tree.num_nodes()                 # include all nodes
+    only_internal = tree.num_nodes(leaves=False) # exclude terminal branches
+    only_leaves = tree.num_nodes(internal=False) # exclude internal branches
+    ```
 
 ## Iterating Over Lengths
 * Branch Lengths
