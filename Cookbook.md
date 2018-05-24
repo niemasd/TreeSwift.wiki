@@ -1,27 +1,38 @@
 This page contains many examples of TreeSwift usage. In all of the examples, I will assume that the tree is in the Newick format in a file called `example.tre` and the loaded `Tree` object is stored in a variable called `tree` (unless stated otherwise).
 
 ## Loading a Tree
-To load a tree, one must use the `treeswift.read_tree_newick` function. As implied by the name, it only reads Newick strings, and TreeSwift does not currently support other tree formats.
+To load a tree, one must use the `treeswift.read_tree_newick` function. As implied by the name, it only reads trees in the Newick format, and TreeSwift does not currently support other tree formats.
+
+A tree can be loaded from a Newick string:
 
 ```python
 from treeswift import read_tree_newick
-tree_string = open('example.tre').read()
+tree_string = "((A,B),(C,D));
 tree = read_tree_newick(tree_string)
 ```
 
-Because TreeSwift reads trees from Newick strings, one can easily load a gzipped tree as well:
+A tree can be loaded from a plain-text Newick file:
+
+```python
+from treeswift import read_tree_newick
+tree_file = "example.tre"
+tree = read_tree_newick(tree_file)
+```
+
+A tree can be loaded from a gzipped Newick file:
 
 ```python
 from treeswift import read_tree_newick
 import gzip
-tree_string = gzip.open('example.tre.gz').read().decode()
-tree = read_tree_newick(tree_string)
+tree_file_gzipped = "example.tre.gz"
+tree = read_tree_newick(tree_file_gzipped)
 ```
 
-Trees can be exported as Newick strings using the `newick` function:
+Trees can be exported as Newick strings using the `newick` function or using the built-in Python `str` command:
 
 ```python
 tree_string = tree.newick()
+tree_string == str(tree) # this is True
 
 # write to plaintext file
 f = open('example_out.tre','w')
