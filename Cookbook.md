@@ -1,6 +1,6 @@
 This page contains many examples of TreeSwift usage. In all of the examples, I will assume that the tree is in the Newick format in a file called `example.tre` and the loaded `Tree` object is stored in a variable called `tree` (unless stated otherwise).
 
-## Loading a Tree
+## Loading and Exporting a Tree
 TreeSwift currently supports loading trees in the Newick and Nexus formats.
 
 A tree can be loaded from a Newick string:
@@ -28,7 +28,7 @@ tree_file_gzipped = "example.tre.gz"
 tree = read_tree_newick(tree_file_gzipped)
 ```
 
-In addition to Newick files, TreeSwift supports loading trees from Nexus files as well:
+TreeSwift also supports loading trees from Nexus files:
 
 ```python
 from treeswift import read_tree_nexus
@@ -36,6 +36,16 @@ tree_file = "example.nex"
 tree1 = read_tree_nexus(tree_file)
 tree_file_gzipped = "example.nex.gz"
 tree2 = read_tree_nexus(tree_file_gzipped)
+```
+
+TreeSwift also supports loading trees from NeXML files:
+
+```python
+from treeswift import read_tree_nexml
+tree_file = "example.nexml"
+tree1 = read_tree_nexml(tree_file)
+tree_file_gzipped = "example.nexml.gz"
+tree2 = read_tree_nexml(tree_file_gzipped)
 ```
 
 Trees can be exported as Newick strings using the `newick` function or using the built-in Python `str` command:
