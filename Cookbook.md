@@ -28,6 +28,16 @@ tree_file_gzipped = "example.tre.gz"
 tree = read_tree_newick(tree_file_gzipped)
 ```
 
+In addition to Newick files, TreeSwift supports loading trees from Nexus files as well:
+
+```python
+from treeswift import read_tree_nexus
+tree_file = "example.nex"
+tree1 = read_tree_nexus(tree_file)
+tree_file_gzipped = "example.nex.gz"
+tree2 = read_tree_nexus(tree_file_gzipped)
+```
+
 Trees can be exported as Newick strings using the `newick` function or using the built-in Python `str` command:
 
 ```python
