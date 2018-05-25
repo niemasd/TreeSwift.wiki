@@ -53,17 +53,13 @@ Trees can be exported as Newick strings using the `newick` function or using the
 ```python
 tree_string = tree.newick()
 tree_string == str(tree) # this is True
+```
 
-# write to plaintext file
-f = open('example_out.tre','w')
-f.write(tree_string)
-f.close()
+Trees can also be written to a Newick file using the `write_tree_newick` function:
 
-# write to gzipped file
-import gzip
-f = gzip.open('example_out.tre.gz','wb',9)
-f.write(tree_string.encode())
-f.close()
+```python
+tree.write_tree_newick('output.tre') # output as plain-text file
+tree.write_tree_newick('output.tre.gz') # output as gzipped file
 ```
 
 For easy searching and manipulation given a label, TreeSwift can create a dictionary mapping labels (strings) to `Node` objects in the `Tree`. By default, the function `label_to_node` only selects leaves:
