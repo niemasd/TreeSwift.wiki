@@ -1,7 +1,7 @@
 This page contains many examples of TreeSwift usage. In all of the examples, I will assume that the tree is in the Newick format in a file called `example.tre` and the loaded `Tree` object is stored in a variable called `tree` (unless stated otherwise).
 
 ## Loading a Tree
-To load a tree, one must use the `treeswift.read_tree_newick` function. As implied by the name, it only reads trees in the Newick format, and TreeSwift does not currently support other tree formats.
+TreeSwift currently supports loading trees in the Newick and Nexus formats.
 
 A tree can be loaded from a Newick string:
 
