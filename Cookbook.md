@@ -216,6 +216,11 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
     labels_to_remove = {'A','B','C'}
     tree3 = tree.extract_tree_with(labels_to_remove)
     ```
+* Reroot
+    ```python
+    tree.reroot(subtending_node,length)
+    ```
+
 * Resolve Polytomies Arbitrarily with 0-length Branches
     ```python
     tree4 = tree.resolve_polytomies()
