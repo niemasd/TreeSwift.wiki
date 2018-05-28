@@ -206,6 +206,10 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
     ```python
     tree.collapse_short_branches(0.05) # collapse all branches <= 0.05 in length
     ```
+* Contract Low-Support Nodes
+    ```python
+    tree.contract_low_support(0.7)
+    ```
 * Extracting Subtree With Labels
     ```python
     labels_to_keep = {'A','B','C'}
