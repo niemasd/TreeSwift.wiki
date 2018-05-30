@@ -60,6 +60,12 @@ tree.write_tree_newick('output.tre') # output as plain-text file
 tree.write_tree_newick('output.tre.gz') # output as gzipped file
 ```
 
+For a more easily human-readable output, trees can also be exported as **indented Newick strings** like in [Newick Utilities](http://cegg.unige.ch/newick_utils) using the `indent` function:
+
+```python
+print(tree.indent())
+```
+
 For easy searching and manipulation given a label, TreeSwift can create a **dictionary mapping labels** (strings) to `Node` objects in the `Tree`. By default, the function `label_to_node` only selects leaves:
 
 ```python
