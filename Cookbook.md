@@ -191,6 +191,17 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
     for delta in tree.coalescence_waiting_times(backward=False): # forward in time (root to leaves)
         print(delta)
     ```
+* Distances from Parent
+    ```python
+    for d in tree.distances_from_parent():               # include all nodes
+        print(d)
+    for d in tree.distances_from_parent(leaves=False):   # exclude leaves
+        print(d)
+    for d in tree.distances_from_parent(internal=False): # exclude internal nodes
+        print(d)
+    for d in tree.distances_from_parent(unlabeled=True): # include unlabeled nodes
+        print(d)
+    ```
 * Distances from Root
     ```python
     for d in tree.distances_from_root():               # include all nodes
@@ -198,6 +209,8 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
     for d in tree.distances_from_root(leaves=False):   # exclude leaves
         print(d)
     for d in tree.distances_from_root(internal=False): # exclude internal nodes
+        print(d)
+    for d in tree.distances_from_root(unlabeled=True): # include unlabeled nodes
         print(d)
     ```
 
