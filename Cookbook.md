@@ -221,6 +221,10 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
     ```python
     tree.collapse_short_branches(0.05) # collapse all branches <= 0.05 in length
     ```
+* **Condense Identically-Labeled Nodes** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.condense))
+    ```python
+    tree.condense()
+    ```
 * **Contract Low-Support Nodes** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.contract_low_support))
     ```python
     tree.contract_low_support(0.7)
