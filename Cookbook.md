@@ -233,7 +233,7 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
 * **Extracting Subtree Without Labels** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.extract_tree_without))
     ```python
     labels_to_remove = {'A','B','C'}
-    tree3 = tree.extract_tree_with(labels_to_remove)
+    tree2 = tree.extract_tree_with(labels_to_remove)
     ```
 * **Rename Nodes** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.rename_nodes))
     ```python
@@ -246,13 +246,13 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
 
 * **Resolve Polytomies Arbitrarily with 0-length Branches** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.resolve_polytomies))
     ```python
-    tree4 = tree.resolve_polytomies()
+    tree2 = tree.resolve_polytomies()
     ```
 * **Scale Edges by Multiplier** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.scale_edges))
     ```python
-    tree5 = tree.scale_edges(100)
+    tree2 = tree.scale_edges(100)
     ```
 * **Suppress Unifurcations** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.suppress_unifurcations))
     ```python
-    tree6 = tree. suppress_unifurcations()
+    tree2 = tree.suppress_unifurcations()
     ```
