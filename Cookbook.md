@@ -1,7 +1,7 @@
 This page contains many examples of TreeSwift usage. In all of the examples, I will assume that the tree is in the Newick format in a file called `example.tre` and the loaded `Tree` object is stored in a variable called `tree` (unless stated otherwise).
 
 ## Loading and Exporting a Tree
-A tree can be loaded from a Newick string:
+A tree can be loaded from a **Newick string**:
 
 ```python
 from treeswift import read_tree_newick
@@ -9,7 +9,7 @@ tree_string = "((A,B),(C,D));
 tree = read_tree_newick(tree_string)
 ```
 
-A tree can be loaded from a plain-text Newick file:
+A tree can be loaded from a **plain-text Newick file**:
 
 ```python
 from treeswift import read_tree_newick
@@ -17,7 +17,7 @@ tree_file = "example.tre"
 tree = read_tree_newick(tree_file)
 ```
 
-A tree can be loaded from a gzipped Newick file:
+A tree can be loaded from a **gzipped Newick file**:
 
 ```python
 from treeswift import read_tree_newick
@@ -26,7 +26,7 @@ tree_file_gzipped = "example.tre.gz"
 tree = read_tree_newick(tree_file_gzipped)
 ```
 
-TreeSwift also supports loading trees from Nexus files:
+TreeSwift also supports loading trees in the **Nexus format**:
 
 ```python
 from treeswift import read_tree_nexus
@@ -36,7 +36,7 @@ tree_file_gzipped = "example.nex.gz"
 tree2 = read_tree_nexus(tree_file_gzipped)
 ```
 
-TreeSwift also supports loading trees from NeXML files:
+TreeSwift also supports loading trees in the **NeXML format**:
 
 ```python
 from treeswift import read_tree_nexml
@@ -46,27 +46,27 @@ tree_file_gzipped = "example.nexml.gz"
 tree2 = read_tree_nexml(tree_file_gzipped)
 ```
 
-Trees can be exported as Newick strings using the `newick` function or using the built-in Python `str` command:
+Trees can be exported as **Newick strings** using the `newick` function or using the built-in Python `str` command:
 
 ```python
 tree_string = tree.newick()
 tree_string == str(tree) # this is True
 ```
 
-Trees can also be written to a Newick file using the `write_tree_newick` function:
+Trees can also be written to a **Newick file** using the `write_tree_newick` function:
 
 ```python
 tree.write_tree_newick('output.tre') # output as plain-text file
 tree.write_tree_newick('output.tre.gz') # output as gzipped file
 ```
 
-For easy searching and manipulation given a label, TreeSwift can create a dictionary mapping labels (strings) to `Node` objects in the `Tree`. By default, the function `label_to_node` only selects leaves:
+For easy searching and manipulation given a label, TreeSwift can create a **dictionary mapping labels** (strings) to `Node` objects in the `Tree`. By default, the function `label_to_node` only selects leaves:
 
 ```python
 map_leaves = tree.label_to_node()
 ```
 
-Alternatively, you can select all nodes, only internal nodes, or the nodes specified by a given set of strings (labels):
+Alternatively, you can select **all nodes**, only **internal nodes**, or the nodes specified by a given set of strings (**labels**):
 
 ```python
 map_all = tree.label_to_node(selection='all')
@@ -75,27 +75,27 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
 ```
 
 ## Performing a Tree Traversal
-* [Pre-Order](https://en.wikipedia.org/wiki/Tree_traversal#Pre-order_(NLR)) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.traverse_preorder))
+* **[Pre-Order](https://en.wikipedia.org/wiki/Tree_traversal#Pre-order_(NLR))** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.traverse_preorder))
     ```python
     for node in tree.traverse_preorder():
         print(node)
     ```
-* [Post-Order](https://en.wikipedia.org/wiki/Tree_traversal#Post-order_(LRN)) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.traverse_postorder))
+* **[Post-Order](https://en.wikipedia.org/wiki/Tree_traversal#Post-order_(LRN))** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.traverse_postorder))
     ```python
     for node in tree.traverse_postorder():
         print(node)
     ```
-* [In-Order](https://en.wikipedia.org/wiki/Tree_traversal#In-order_(LNR)) (only for fully-bifurcating trees, i.e., all nodes have 0 or 2 children) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.traverse_inorder))
+* **[In-Order](https://en.wikipedia.org/wiki/Tree_traversal#In-order_(LNR))** (only for fully-bifurcating trees, i.e., all nodes have 0 or 2 children) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.traverse_inorder))
     ```python
     for node in tree.traverse_inorder():
         print(node)
     ```
-* [Level-Order](https://en.wikipedia.org/wiki/Tree_traversal#Breadth-first_search) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.traverse_levelorder))
+* **[Level-Order](https://en.wikipedia.org/wiki/Tree_traversal#Breadth-first_search)** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.traverse_levelorder))
     ```python
     for node in tree.traverse_levelorder():
         print(node)
     ```
-* Root-Distance-Order (in ascending or descending order of distance from the root) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.traverse_rootdistorder))
+* **Root-Distance-Order** (in ascending or descending order of distance from the root) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.traverse_rootdistorder))
     ```python
     for node in tree.traverse_rootdistorder():
         print(node)
