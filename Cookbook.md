@@ -66,6 +66,16 @@ For a more easily human-readable output, trees can also be exported as **indente
 print(tree.indent())
 ```
 
+To iterate over the **labels** of the `Tree`, you can use the `labels` function:
+```python
+for label in tree.labels():               # include all nodes
+    print(label)
+for label in tree.labels(leaves=False):   # exclude leaves
+    print(label)
+for label in tree.labels(internal=False): # exclude internal nodes
+    print(label)
+```
+
 For easy searching and manipulation given a label, TreeSwift can create a **dictionary mapping labels** (strings) to `Node` objects in the `Tree`. By default, the function `label_to_node` only selects leaves:
 
 ```python
