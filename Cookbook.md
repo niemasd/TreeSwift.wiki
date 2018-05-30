@@ -237,6 +237,10 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
     labels_to_remove = {'A','B','C'}
     tree3 = tree.extract_tree_with(labels_to_remove)
     ```
+* Rename Nodes
+    ```python
+    tree.rename_nodes({'foo':'bar'})
+    ```
 * Reroot
     ```python
     tree.reroot(subtending_node,length)
