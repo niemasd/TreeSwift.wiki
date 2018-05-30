@@ -102,75 +102,75 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
     ```
 
 ## Tree Properties
-* Average Branch Length ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.avg_branch_length))
+* **Average Branch Length** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.avg_branch_length))
     ```python
     all_branches  = tree.avg_branch_length()               # include all branches
     only_internal = tree.avg_branch_length(terminal=False) # exclude terminal branches
     only_terminal = tree.avg_branch_length(internal=False) # exclude internal branches
     ```
-* Closest Leaf to Root ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.closest_leaf_to_root))
+* **Closest Leaf to Root** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.closest_leaf_to_root))
     ```python
     leaf,distance = tree.closest_leaf_to_root() # returns a (leaf,distance) tuple
     ```
-* Diameter (i.e., maximum leaf-to-leaf distance) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.diameter))
+* **Diameter** (i.e., maximum leaf-to-leaf distance) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.diameter))
     ```python
     d = tree.diameter()
     ```
-* Distance Between Pair of Leaves ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.distance_between))
+* **Distance Between Pair of Leaves** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.distance_between))
     ```python
     d = tree.distance_between(u,v) # u and v are Node objects
     ```
-* Distance Matrix (patristic distances between leaves) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.distance_matrix))
+* **Distance Matrix** (patristic distances between leaves) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.distance_matrix))
     ```python
     M = tree.distance_matrix()
     ```
-* Edge Length Sum (i.e., Tree Length) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.edge_length_sum))
+* **Edge Length Sum** (i.e., Tree Length) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.edge_length_sum))
     ```python
     all_edges = tree.edge_length_sum()                   # include all branches
     only_internal = tree.edge_length_sum(terminal=False) # exclude terminal branches
     only_terminal = tree.edge_length_sum(internal=False) # exclude internal branches
     ```
-* Furthest Node from Root ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.furthest_from_root))
+* **Furthest Node from Root** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.furthest_from_root))
     ```python
     node,distance = tree.furthest_from_root() # returns a (node,distance) tuple
     ```
-* Gamma Statistic (Pybus and Harvey, 2000) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.gamma_statistic))
+* **Gamma Statistic** ([Pybus and Harvey, 2000](http://rspb.royalsocietypublishing.org/content/267/1459/2267)) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.gamma_statistic))
     ```python
     gamma = tree.gamma_statistic()
     ```
-* Height (i.e., maximum distance from root) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.height))
+* **Height** (i.e., maximum distance from root) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.height))
     ```python
     h = tree.height()
     ```
-* Most Recent Common Ancestor ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.mrca))
+* **[Most Recent Common Ancestor](https://en.wikipedia.org/wiki/Most_recent_common_ancestor)** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.mrca))
     ```python
     leaves_of_interest = {'A','B','C'}
     m = tree.mrca(leaves_of_interest) # returns MRCA of A, B, and C
     ```
-* Number of Lineages at Given Distance from Root ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.num_lineages_at))
+* **Number of Lineages at Given Distance from Root** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.num_lineages_at))
     ```python
     num = tree.num_lineages_at(0.5)
     ```
-* Number of Nodes ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.num_nodes))
+* **Number of Nodes** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.num_nodes))
     ```python
     all_nodes = tree.num_nodes()                 # include all nodes
     only_internal = tree.num_nodes(leaves=False) # exclude terminal nodes
     only_leaves = tree.num_nodes(internal=False) # exclude internal nodes
     ```
-* Sackin Index ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.sackin))
+* **[Sackin Index](https://academic.oup.com/sysbio/article-abstract/21/2/225/1713481)** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.sackin))
     ```python
     sackin_by_leaves = tree.sackin()               # default normalizes by number of leaves
     sackin_by_yule = tree.sackin(normalize='yule') # normalize to Yule model
     sackin_by_pda = tree.sackin(normalize='pda')   # normalize to the PDA model
     sackin_raw = tree.sackin(normalize=None)       # don't normalize
     ```
-* Treeness (sum of internal branch lengths / sum of all branch lengths) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.treeness))
+* **Treeness** (sum of internal branch lengths / sum of all branch lengths) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.treeness))
     ```python
     t = tree.treeness()
     ```
 
 ## Iterating Over Lengths
-* Branch Lengths ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.branch_lengths))
+* **Branch Lengths** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.branch_lengths))
     ```python
     for branch_length in tree.branch_lengths():               # include all branches
         print(branch_length)
@@ -179,21 +179,21 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
     for branch_length in tree.branch_lengths(internal=False): # exclude internal branches
         print(branch_length)
     ```
-* Coalescence Times ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.coalescence_times))
+* **Coalescence Times** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.coalescence_times))
     ```python
     for time in tree.coalescence_times():               # backward in time (leaves to root)
         print(time)
     for time in tree.coalescence_times(backward=False): # forward in time (root to leaves)
         print(time)
     ```
-* Coalescence Waiting Times ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.coalescence_waiting_times))
+* **Coalescence Waiting Times** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.coalescence_waiting_times))
     ```python
     for delta in tree.coalescence_waiting_times():               # backward in time (leaves to root)
         print(delta)
     for delta in tree.coalescence_waiting_times(backward=False): # forward in time (root to leaves)
         print(delta)
     ```
-* Distances from Parent ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.distances_from_parent))
+* **Distances from Parent** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.distances_from_parent))
     ```python
     for d in tree.distances_from_parent():               # include all nodes
         print(d)
@@ -204,7 +204,7 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
     for d in tree.distances_from_parent(unlabeled=True): # include unlabeled nodes
         print(d)
     ```
-* Distances from Root ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.distances_from_root))
+* **Distances from Root** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.distances_from_root))
     ```python
     for d in tree.distances_from_root():               # include all nodes
         print(d)
@@ -217,42 +217,42 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
     ```
 
 ## Tree Modifications
-* Collapse Short Branches ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.collapse_short_branches))
+* **Collapse Short Branches** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.collapse_short_branches))
     ```python
     tree.collapse_short_branches(0.05) # collapse all branches <= 0.05 in length
     ```
-* Contract Low-Support Nodes ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.contract_low_support))
+* **Contract Low-Support Nodes** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.contract_low_support))
     ```python
     tree.contract_low_support(0.7)
     ```
-* Extracting Subtree With Labels ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.extract_tree_with))
+* **Extracting Subtree With Labels** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.extract_tree_with))
     ```python
     labels_to_keep = {'A','B','C'}
     tree2 = tree.extract_tree_with(labels_to_keep)
     ```
-* Extracting Subtree Without Labels ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.extract_tree_without))
+* **Extracting Subtree Without Labels** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.extract_tree_without))
     ```python
     labels_to_remove = {'A','B','C'}
     tree3 = tree.extract_tree_with(labels_to_remove)
     ```
-* Rename Nodes ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.rename_nodes))
+* **Rename Nodes** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.rename_nodes))
     ```python
     tree.rename_nodes({'foo':'bar'})
     ```
-* Reroot ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.reroot))
+* **Reroot** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.reroot))
     ```python
     tree.reroot(subtending_node,length)
     ```
 
-* Resolve Polytomies Arbitrarily with 0-length Branches ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.resolve_polytomies))
+* **Resolve Polytomies Arbitrarily with 0-length Branches** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.resolve_polytomies))
     ```python
     tree4 = tree.resolve_polytomies()
     ```
-* Scale Edges by Multiplier ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.scale_edges))
+* **Scale Edges by Multiplier** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.scale_edges))
     ```python
     tree5 = tree.scale_edges(100)
     ```
-* Suppress Unifurcations ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.suppress_unifurcations))
+* **Suppress Unifurcations** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.suppress_unifurcations))
     ```python
     tree6 = tree. suppress_unifurcations()
     ```
