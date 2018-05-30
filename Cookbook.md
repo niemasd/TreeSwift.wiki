@@ -1,8 +1,6 @@
 This page contains many examples of TreeSwift usage. In all of the examples, I will assume that the tree is in the Newick format in a file called `example.tre` and the loaded `Tree` object is stored in a variable called `tree` (unless stated otherwise).
 
 ## Loading and Exporting a Tree
-TreeSwift currently supports loading trees in the Newick and Nexus formats.
-
 A tree can be loaded from a Newick string:
 
 ```python
@@ -77,48 +75,48 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
 ```
 
 ## Performing a Tree Traversal
-* [Pre-Order](https://en.wikipedia.org/wiki/Tree_traversal#Pre-order_(NLR))
+* [Pre-Order](https://en.wikipedia.org/wiki/Tree_traversal#Pre-order_(NLR)) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.traverse_preorder))
     ```python
     for node in tree.traverse_preorder():
         print(node)
     ```
-* [Post-Order](https://en.wikipedia.org/wiki/Tree_traversal#Post-order_(LRN))
+* [Post-Order](https://en.wikipedia.org/wiki/Tree_traversal#Post-order_(LRN)) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.traverse_postorder))
     ```python
     for node in tree.traverse_postorder():
         print(node)
     ```
-* [In-Order](https://en.wikipedia.org/wiki/Tree_traversal#In-order_(LNR)) (only for fully-bifurcating trees, i.e., all nodes have 0 or 2 children)
+* [In-Order](https://en.wikipedia.org/wiki/Tree_traversal#In-order_(LNR)) (only for fully-bifurcating trees, i.e., all nodes have 0 or 2 children) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.traverse_inorder))
     ```python
     for node in tree.traverse_inorder():
         print(node)
     ```
-* [Level-Order](https://en.wikipedia.org/wiki/Tree_traversal#Breadth-first_search)
+* [Level-Order](https://en.wikipedia.org/wiki/Tree_traversal#Breadth-first_search) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.traverse_levelorder))
     ```python
     for node in tree.traverse_levelorder():
         print(node)
     ```
-* Root-Distance-Order (in ascending or descending order of distance from the root)
+* Root-Distance-Order (in ascending or descending order of distance from the root) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.traverse_rootdistorder))
     ```python
     for node in tree.traverse_rootdistorder():
         print(node)
     ```
 
 ## Tree Properties
-* Average Branch Length
+* Average Branch Length ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.avg_branch_length))
     ```python
     all_branches  = tree.avg_branch_length()               # include all branches
     only_internal = tree.avg_branch_length(terminal=False) # exclude terminal branches
     only_terminal = tree.avg_branch_length(internal=False) # exclude internal branches
     ```
-* Closest Leaf to Root
+* Closest Leaf to Root ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.closest_leaf_to_root))
     ```python
     leaf,distance = tree.closest_leaf_to_root() # returns a (leaf,distance) tuple
     ```
-* Diameter (i.e., maximum leaf-to-leaf distance)
+* Diameter (i.e., maximum leaf-to-leaf distance) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.diameter))
     ```python
     d = tree.diameter()
     ```
-* Distance Between Pair of Leaves
+* Distance Between Pair of Leaves ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.distance_between))
     ```python
     d = tree.distance_between(u,v) # u and v are Node objects
     ```
