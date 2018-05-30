@@ -118,6 +118,10 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
     ```python
     d = tree.diameter()
     ```
+* Distance Between Pair of Leaves
+    ```python
+    d = tree.distance_between(u,v) # u and v are Node objects
+    ```
 * Distance Matrix (patristic distances between leaves)
     ```python
     M = tree.distance_matrix()
