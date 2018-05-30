@@ -157,7 +157,7 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
     only_internal = tree.num_nodes(leaves=False) # exclude terminal nodes
     only_leaves = tree.num_nodes(internal=False) # exclude internal nodes
     ```
-* **[Sackin Index](https://academic.oup.com/sysbio/article-abstract/21/2/225/1713481)** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.sackin))
+* **Sackin Index** ([Sackin 1972](https://academic.oup.com/sysbio/article-abstract/21/2/225/1713481)) ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.sackin))
     ```python
     sackin_by_leaves = tree.sackin()               # default normalizes by number of leaves
     sackin_by_yule = tree.sackin(normalize='yule') # normalize to Yule model
