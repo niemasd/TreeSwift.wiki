@@ -266,7 +266,7 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
 
 * **Resolve Polytomies Arbitrarily with 0-length Branches** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.resolve_polytomies))
     ```python
-    tree2 = tree.resolve_polytomies()
+    tree.resolve_polytomies()
     ```
 * **Scale Edges by Multiplier** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.scale_edges))
     ```python
