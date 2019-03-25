@@ -274,5 +274,5 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
     ```
 * **Suppress Unifurcations** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.suppress_unifurcations))
     ```python
-    tree2 = tree.suppress_unifurcations()
+    tree.suppress_unifurcations()
     ```
