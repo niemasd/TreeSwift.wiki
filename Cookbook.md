@@ -263,7 +263,6 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
     ```python
     tree.reroot(subtending_node,length)
     ```
-
 * **Resolve Polytomies Arbitrarily with 0-length Branches** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.resolve_polytomies))
     ```python
     tree.resolve_polytomies()
@@ -275,4 +274,15 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
 * **Suppress Unifurcations** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.suppress_unifurcations))
     ```python
     tree.suppress_unifurcations()
+    ```
+
+## Visualizations
+* **Drawing the Tree** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.draw))
+    ```python
+    tree.draw()
+    ```
+* **Lineages Through Time (LTT) Plot** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.lineages_through_time))
+    ```python
+    tree.lineages_through_time()
+    tree.ltt() # equivalent shorthand
     ```
