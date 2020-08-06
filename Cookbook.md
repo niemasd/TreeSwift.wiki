@@ -253,7 +253,7 @@ map_specific = tree.label_to_node(selection={'A','B','C'})
 * **Extracting Subtree Without Labels** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.extract_tree_without))
     ```python
     labels_to_remove = {'A','B','C'}
-    tree2 = tree.extract_tree_with(labels_to_remove)
+    tree2 = tree.extract_tree_without(labels_to_remove)
     ```
 * **Rename Nodes** ([documentation](https://niemasd.github.io/TreeSwift/#treeswift.Tree.rename_nodes))
     ```python
