@@ -46,6 +46,15 @@ tree_file_gzipped = "example.nexml.gz"
 tree2 = read_tree_nexml(tree_file_gzipped)
 ```
 
+TreeSwift also supports manually creating a tree from scratch:
+
+```python
+from treeswift import Tree, Node
+tree = Tree()
+tree.root.add_child(Node("A"))
+tree.root.add_child(Node("B"))
+```
+
 Trees can be exported as **Newick strings** using the `newick` function or using the built-in Python `str` command:
 
 ```python
