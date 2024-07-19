@@ -1,4 +1,4 @@
-TreeSwift is a Python package for efficiently traversing and manipulating ultra-large phylogenetic trees. It has been tested on Python 2.6-2.7 and 3.3-3.7, but it should theoretically work on all versions.
+TreeSwift is a Python package for efficiently traversing and manipulating ultra-large phylogenetic trees. It should support all versions of Python 3.
 
 ## Installation
 TreeSwift can be installed using `pip`:
